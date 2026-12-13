@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content="width=device-width,initial-scale=1.0">
+
+        <title>TishX Password Generator</title>
+
+        <link rel = "stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <div class = "container">
+
+            <!--Header-->
+            <header>
+                <h1>TishX <span>Password Generator</span></h1>
+                <p>Generate strong and secure passwords.</p>
+            </header>
+
+            <!--Password disply-->
+            <section class = "password-section">
+                <label for = "password">Generated Password</label>
+                <div class="password-box">
+
+                    <input
+                    type="text"
+                    id="password"
+                    placeholder="Your password will appear here"
+                    readonly>
+
+                    <button id = "copyBtn" type="button">
+                        copy
+                    </button>
+                </div>
+            </section>
+
+            <!--passW length-->
+            <section class="settings">
+                <div class="length-header">
+                    <label for = "length">Password Length</label>
+                    <span id = "lengthValue">16</span>
+                </div>
+
+                <input
+                type="range"
+                id="length"
+                min="8"
+                max="64"
+                value="16" >
+
+                <!--Character option-->
+                <div class="options">
+
+                    <label>
+                        <input
+                        type = "checkbox"
+                        id = "uppercase"
+                        checked >
+                        Uppercase letters(A-Z)
+                    </label>
+
+                     <label>
+                        <input
+                        type = "checkbox"
+                        id = "lowercase"
+                        checked >
+                        Lowercase letters(a-z)
+                    </label>
+
+                     <label>
+                        <input
+                        type = "checkbox"
+                        id = "numbers"
+                        checked >
+                        Numbers(0-9)
+                    </label>
+
+                     <label>
+                        <input
+                        type = "checkbox"
+                        id = "symbols"
+                        checked >
+                        Symbols (!@#$%^&*)
+                    </label>
+
+                </div>
+            </section>
+
+            <!--Button(Generate)-->
+            <button id = "generateBtn" type="button">
+                Generate Password
+            </button>
+
+            <!--PassW Strength-->
+            <div class="strength-section">
+                <p>
+                    Strength: <span id ="strength">
+                        Not Generated
+                    </span>
+                </p>
+
+                <div class="strength-bar">
+                    <div id = "strengthFill"></div>
+                </div>
+            </div>
+
+            <!--Footer-->
+            <footer>
+                <p>
+                    Developed by Tishan Madhusara(TishX) | 2026
+                </p>
+            </footer>
+        </div>
+
+        <script src = "script.js"></script>
+    </body>
+</html>
