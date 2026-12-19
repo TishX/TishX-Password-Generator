@@ -22,8 +22,10 @@ Generate random passwords with customizable length and character options.
 - CSS3
 - JavaScript
 
+
 ## Project Structure
 
+```text
 TishX-Password-Generator/
 │
 ├── index.html
@@ -32,7 +34,9 @@ TishX-Password-Generator/
 ├── README.md
 │
 └── screenshots/
-    ├── password-generator.png
+    └── password-generator.png
+```
+
 
 ## How to Use
 
