@@ -29,7 +29,10 @@ TishX-Password-Generator/
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+├── README.md
+│
+└── screenshots/
+    ├── password-generator.png
 
 ## How to Use
 
@@ -40,6 +43,10 @@ TishX-Password-Generator/
 5. Choose a password length.
 6. Click Generate Password.
 7. Copy your generated password.
+
+## Screenshots
+
+![TishX Password Generator](screenshots/password-generator.png)
 
 ## Developer
 
